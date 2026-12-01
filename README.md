@@ -1,8 +1,8 @@
 # One Word for Monday — Grinday
 
 [![make.fun](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
-[![rank](https://make.fun/badge/rank/ayangg88/one-word-monday-01.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
-[![reward](https://make.fun/badge/reward/ayangg88/one-word-monday-01.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
+[![rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/ayangg88/one-word-monday-01/rank.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
+[![reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/ayangg88/one-word-monday-01/reward.svg)](https://make.fun/competitions/u-jackxyz72-one-word-for-monday-b652034d)
 
 **Grinday** — one word to stand in for Monday.
 
